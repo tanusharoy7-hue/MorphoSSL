@@ -1,0 +1,15 @@
+33 epoch 1 latent MSE 0.9048281105359396
+33 epoch 4 latent MSE 0.6100903882582982
+33 epoch 8 latent MSE 0.5864808861414591
+33 epoch 12 latent MSE 0.5729617651303609
+33 epoch 16 latent MSE 0.5676303448279699
+heldout pretext {'random_mse': 2.222806453704834, 'ssl_mse': 0.6078389286994934, 'zero_predictor_mse': 1.054624080657959}
+33 random 2 {'labels_per_class': 2, 'labeled_images': 6, 'fraction': 0.01, 'accuracy': 0.40555555555555556, 'macro_f1': 0.4018642891168242, 'dice': 0.9605051201403755, 'iou': 0.9271752772942164, 'pixel_accuracy': 0.9869086371527778, 'confusion': [[34, 22, 4], [32, 16, 12], [26, 11, 23]]}
+33 random 10 {'labels_per_class': 10, 'labeled_images': 30, 'fraction': 0.05, 'accuracy': 0.5277777777777778, 'macro_f1': 0.5235620495383839, 'dice': 0.9779722762356505, 'iou': 0.9571079017932517, 'pixel_accuracy': 0.9933702256944444, 'confusion': [[38, 9, 13], [32, 21, 7], [17, 7, 36]]}
+33 random 30 {'labels_per_class': 30, 'labeled_images': 90, 'fraction': 0.15, 'accuracy': 0.6333333333333333, 'macro_f1': 0.6312412295258558, 'dice': 0.9784222195780556, 'iou': 0.9580472407668803, 'pixel_accuracy': 0.9935601128472222, 'confusion': [[30, 19, 11], [12, 44, 4], [12, 8, 40]]}
+33 random 200 {'labels_per_class': 200, 'labeled_images': 600, 'fraction': 1.0, 'accuracy': 0.7666666666666667, 'macro_f1': 0.7666666666666667, 'dice': 0.9798421561668786, 'iou': 0.9607001779884989, 'pixel_accuracy': 0.9939995659722223, 'confusion': [[41, 11, 8], [11, 47, 2], [8, 2, 50]]}
+33 ssl 2 {'labels_per_class': 2, 'labeled_images': 6, 'fraction': 0.01, 'accuracy': 0.4166666666666667, 'macro_f1': 0.4033567175136634, 'dice': 0.9622775169468277, 'iou': 0.9296596444877262, 'pixel_accuracy': 0.9878363715277778, 'confusion': [[38, 13, 9], [34, 14, 12], [32, 5, 23]]}
+33 ssl 10 {'labels_per_class': 10, 'labeled_images': 30, 'fraction': 0.05, 'accuracy': 0.48333333333333334, 'macro_f1': 0.48487358484300147, 'dice': 0.9771584500361418, 'iou': 0.9555493350165187, 'pixel_accuracy': 0.9931586371527777, 'confusion': [[21, 23, 16], [24, 31, 5], [16, 9, 35]]}
+33 ssl 30 {'labels_per_class': 30, 'labeled_images': 90, 'fraction': 0.15, 'accuracy': 0.6388888888888888, 'macro_f1': 0.636297063469646, 'dice': 0.9779581839235795, 'iou': 0.9571081085428751, 'pixel_accuracy': 0.9934136284722223, 'confusion': [[29, 13, 18], [11, 42, 7], [14, 2, 44]]}
+33 ssl 200 {'labels_per_class': 200, 'labeled_images': 600, 'fraction': 1.0, 'accuracy': 0.7444444444444445, 'macro_f1': 0.7445400545251514, 'dice': 0.9791007717520589, 'iou': 0.9592904253158648, 'pixel_accuracy': 0.9937717013888889, 'confusion': [[41, 7, 12], [8, 50, 2], [13, 4, 43]]}
+DONE 33

@@ -1,0 +1,1 @@
+PASS: health, homepage, both encoders, deterministic output, png sizes, Dice recomputation, saved mask parity, invalid ID/model
