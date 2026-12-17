@@ -1,5 +1,5 @@
 # MorphoSSL — R4 Research Track
-**Tanusha Roy**
+**Tanusha Roy and Tanya Rai**
 
 **Important:** This package contains an experimentally completed **synthetic microscopy pilot** and a runnable **real PathMNIST classification extension**. It is not yet validated on actual histopathological images. The real dataset download returned HTTP 403 from the development workspace. No real-image performance is claimed. The synthetic data are computer-generated shapes and textures, not human tissue, and the app is not a medical diagnostic tool.
 
